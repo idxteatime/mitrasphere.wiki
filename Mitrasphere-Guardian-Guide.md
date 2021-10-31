@@ -28,7 +28,9 @@ Your priorities in a fight are, in order:
 
 ## Weapons
 
-Core rainbows in priority order:
+### Core rainbows
+
+In priority order:
 
 - Cursed Fang (cursed): primary AOE aggro, see [Cursed/Clod](#cursedclod) for explanation
 - Mitra Knight’s Spada (mitra): 30% pdef buff on party, extended by stone
@@ -36,24 +38,57 @@ Core rainbows in priority order:
 - Draak Shield (draak): additional 30% (50% on DK) pdef buff on party for 7.9s, for blocking 1-2 strong AOE attacks
 - Träne Schild (trane): additional 30% (50% on DK) mdef buff on party for 7.9s, for blocking 1-2 strong AOE attacks
 
-Required; should only be replaced by a rainbow weapon that works as well or better:
+### Required non-rainbows
+
+Should only be replaced by a rainbow weapon that works as well or better:
 
 - Steel Falchion (steel/falc) - 50% pdef and mdef buff on self
 - Bronze Spatha (bronze/spatha) - 800% aggro multiplier on all attacks
 - Stone Plate (stone/plate) - 10% (20% with DK) pdef and mdef buff on party, extends mitra/folia
+- Abyss Gladius (abyss) - 20% pdef buff on party, poor man's mitra if no mitra
+- Blume Schild (blume) - 20% mdef buff on party, poor man's folia if no folia
 
-Other important components (non-rainbows listed):
+
+### Other important components
+
+Non-rainbows listed, replace with rainbows that have the same effects:
 
 - Holy Lance (lance/spear) - extends steel, does guardian damage to build aggro
 - Holy Spine (spine)/Wood Semence (germ): 20% increased healing received
 - Lebelle (bell)/Mythril Cutlass (cutlass): AOE damage for maintaining AOE aggro; bell can also extend bronze
 - Crystal Clod (clod): single target version of cursed, see [Cursed/Clod](#cursedclod)
 
-Having the core weapons will usually leave you with 1-2 flex slots for other rainbows you might own, or a back item for fights that need it
+### Cursed/Clod
 
-### Cursed/Clod ###
+Cursed Fang and its single-target non-rainbow counterpart Crystal Clod do not work exactly as they are described. Many folks have attempted to discern the exact mechanics of their aggro-stealing effect, but no one has yet to get all the numbers to add up in a sensible way.
 
-Cursed Fang and its single-target non-rainbow counterpart Crystal Clod do not work exactly as they are described.
+We know the following for sure:
+
+- on use (regardless of misses), you immediately gain aggro
+- the amount of hate received is the highest hate value on your team other than yourself
+- there is some cumulative aspect to the hate gain, rather than just an overwrite as the description says
+
+There are two prevailing theories on the cumulative aspect:
+- on use, you steal the highest hate value, and everyone else's hate is reset to 0
+- on use, the highest hate value is added to your current hate value
+
+Both explanations more or less support the observed effect: as you continue to use cursed/clod as the fight goes on, you can hold aggro for longer and longer before you need to use it again; if you use it when the enemy is below 50% health, you will keep aggro the rest of the fight.
+
+Regardless of the exact mechanics, cursed/clod is extremely valuable as an aggro weapon because it scales with your teammate's damage/healing - no matter how strong your DPS/healers are, you are guaranteed to maintain aggro after a certain point in the fight. In particular, while ST aggro is relatively easy to maintain with bronze and guardian damage weapons, AOE shields are very rare, and guardian damage AOE shields are even rarer, making AOE aggro very difficult when playing with strong DPS. This makes Cursed Fang the one rainbow you definitely want to have.
+
+Here is my guidance for using cursed/clod
+
+### General weapon grid template
+
+1. mitra/folia
+1. mitra/folia or flex if only one type of damage
+1. steel
+1. stone
+1. bronze or flex if relying on cursed/clod for aggro
+1. st aggro (clod/lance/guardian damage shield)
+1. aoe aggro (cursed/mythril/bell/aoe large damage shield) or flex if only one enemy
+1. back/healing item (frutta/wood semence/angel mirror/tamtam) or flex if no back needed
+
 
 ## Armor/Accessories/Support
 
