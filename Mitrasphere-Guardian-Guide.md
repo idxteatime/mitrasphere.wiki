@@ -30,7 +30,7 @@ Your priorities in a fight are, in order:
 
 Core rainbows in priority order:
 
-- Cursed Fang (cursed): primary AOE aggro, see [Cursed/Clod] for explanation
+- Cursed Fang (cursed): primary AOE aggro, see [Cursed/Clod](#cursedclod) for explanation
 - Mitra Knight’s Spada (mitra): 30% pdef buff on party, extended by stone
 - Folia Guard (folia): 30% mdef buff on party, extended by stone
 - Draak Shield (draak): additional 30% (50% on DK) pdef buff on party for 7.9s, for blocking 1-2 strong AOE attacks
@@ -47,7 +47,7 @@ Other important components (non-rainbows listed):
 - Holy Lance (lance/spear) - extends steel, does guardian damage to build aggro
 - Holy Spine (spine)/Wood Semence (germ): 20% increased healing received
 - Lebelle (bell)/Mythril Cutlass (cutlass): AOE damage for maintaining AOE aggro; bell can also extend bronze
-- Crystal Clod (clod): single target version of cursed, see [Cursed/Clod](#Cursed/Clod)
+- Crystal Clod (clod): single target version of cursed, see [Cursed/Clod](#cursedclod)
 
 Having the core weapons will usually leave you with 1-2 flex slots for other rainbows you might own, or a back item for fights that need it
 
