@@ -16,12 +16,10 @@ team elem res | birka rogue |
 self elem res | bugle | talisman kardo | seal glass
 hate gain up | bronze | terra
 hate gain ext | jadeite ember harp lilium
-st hate steal | clod
-aoe hate steal | cursed
 recovery up | | spine mirror 
 self heal | velme luna glass tamtam | mitra flor folia rogue
-st dmg | jadeite glanz lilium kardo | mer kerat adamante elmira aetos bellows | terra 
-aoe dmg | clima | angel ember harp | inferno
+st aggro | clod jadeite glanz lilium kardo | mer kerat adamante elmira aetos bellows | terra 
+aoe dmg | cursed clima | angel ember harp | inferno
 team dmg buff | cct | inferno glimmer seal
 enemy dmg down | | angel
 guts | kerat | belial | | ardea
