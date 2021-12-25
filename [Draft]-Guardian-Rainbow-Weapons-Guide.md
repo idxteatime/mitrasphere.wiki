@@ -19,7 +19,7 @@ hate gain ext | jadeite ember harp lilium
 recovery up | | spine mirror 
 self heal | velme luna glass tamtam | mitra flor folia rogue
 st aggro | clod jadeite glanz lilium kardo | mer kerat adamante elmira aetos bellows | terra 
-aoe dmg | cursed clima | angel ember harp | inferno
+aoe aggro | cursed clima | angel ember harp riemel | inferno
 team dmg buff | cct | inferno glimmer seal
 enemy dmg down | | angel
 guts | kerat | belial | | ardea
