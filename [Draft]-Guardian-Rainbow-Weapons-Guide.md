@@ -17,9 +17,9 @@ self elem res | bugle | talisman kardo | seal glass
 hate gain up | bronze | terra
 hate gain ext | jadeite ember harp lilium
 recovery up | | spine mirror 
-self heal | velme luna glass tamtam | mitra flor folia rogue
+self heal | velme luna glass tamtam | mitra flor folia rogue | | amber
 st aggro | clod jadeite glanz lilium kardo | mer kerat adamante elmira aetos bellows | terra 
-aoe aggro | cursed clima | angel ember harp riemel | inferno
+aoe aggro | cursed clima | angel ember harp riemel | inferno | amber
 team dmg buff | cct | inferno glimmer seal
 enemy dmg down | | angel
 guts | kerat | belial | | ardea
